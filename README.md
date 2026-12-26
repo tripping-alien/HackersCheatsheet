@@ -1,6 +1,7 @@
 # 🛡️ Hacker's Cheatsheet — Cybersecurity & Pentesting Quick Reference
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Render-22c55e?style=for-the-badge&logo=render)](https://hackerscheatsheet.onrender.com/)
+[![Google Play](https://img.shields.io/badge/Google_Play-Manual-00E676?style=for-the-badge&logo=google-play&logoColor=white)](https://play.google.com/store/apps/details?id=net.smalltalkapps.cheatsheet)
 [![Studio](https://img.shields.io/badge/Studio-smalltalkapps.art-FFBE3B.svg)](https://smalltalkapps.art)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 [![Google Verified](https://img.shields.io/badge/Google_Search-Console_Verified-blue?style=for-the-badge)](https://hackerscheatsheet.onrender.com/)
@@ -386,19 +387,22 @@ run
 # Chisel (Target: Connect to server and create tunnel)
 ./chisel client 10.0.0.5:8000 R:1080:socks
 
-Project & Hosting
+## Project & Hosting
 | Feature | Details |
 |---|---|
 | Technology Stack | HTML5, CSS3 (hacker aesthetic), Vanilla JS for client-side functionality (copy, collapse, translation). |
 | Core Principle | Fully self-contained in a single index.html file for portability. |
-| File Structure | index.html (main cheatsheet), README.md (this file). |
-Contribution & Customization
-Contributions are welcome! Feel free to open a Pull Request (PR) to add new tools, templates, or safer workflows.
-Customization
+| File Structure | `index.html` (main cheatsheet), `README.md`, [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md). |
+
+## Contribution & Customization
+Contributions are welcome! Review [CONTRIBUTING.md](CONTRIBUTING.md) and our [Code of Conduct](CODE_OF_CONDUCT.md) before opening a Pull Request (PR) to add new tools, templates, or safer workflows.
+### Customization
 The cheatsheet is easy to adapt to your style:
- * Edit the <div class="section-container"> blocks in index.html to add, remove, or modify sections and commands.
- * Tweak the CSS color variables defined under :root in the <style> block for instant theme changes.
-Suggested Git Workflow
+ * Edit the `<div class="section-container">` blocks in `index.html` to add, remove, or modify sections and commands.
+ * Tweak the CSS color variables defined under `:root` in the `<style>` block for instant theme changes.
+
+### Suggested Git Workflow
+```bash
 # 1. Create a new branch for your feature/fix
 git checkout -b feat/add-new-section
 
@@ -410,14 +414,14 @@ git commit -m "feat: Add new section for file transfer methods"
 
 # 4. Push and open a Pull Request
 git push origin feat/add-new-section
-# Open a PR on GitHub from feat/add-new-section -> main
+```
 
-Ethical & Legal Notice
+## Security Policy
+Please review [SECURITY.md](SECURITY.md) to report any security or XSS issue responsibly.
+
+## Ethical & Legal Notice
 This project is intended for authorized penetration testing, lab simulations, and defensive training only. The author assumes no liability for misuse. You are responsible for your own actions and for ensuring you have the proper legal authority for any active testing you conduct.
 By using this cheatsheet, you confirm you understand and will comply with all applicable laws and obtain proper, current authorization before conducting any active testing.
-License
-MIT License
-Copyright (c) 2025 SmallTalk Apps
-Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
-The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+## License
+MIT License — see [LICENSE](LICENSE). Copyright (c) 2025–2026 [SmallTalk Apps](https://smalltalkapps.art/).
